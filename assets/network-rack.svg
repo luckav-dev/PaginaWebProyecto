@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">Rack de Red e Infraestructura</title>
+  <desc id="desc">Ilustración premium de instalación de redes, rack de telecomunicaciones y cobertura wifi por Northbyte Solutions.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6f9fc"/>
+      <stop offset="100%" stop-color="#edf3f9"/>
+    </linearGradient>
+    <linearGradient id="rackGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="ledGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="ledBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <filter id="heavyShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+    <filter id="glowGreen" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="glowBlue" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="960" height="640" rx="24" fill="url(#bgGrad)"/>
+
+  <!-- Network Rack and Wi-Fi Setup Layout -->
+  <g transform="translate(60, 20)">
+    
+    <!-- Large Server Rack Cabinet (Left / Center) -->
+    <g transform="translate(140, 60)" filter="url(#heavyShadow)">
+      <!-- Outer Metal Frame -->
+      <rect width="320" height="480" rx="20" fill="#334155" />
+      <rect x="10" y="10" width="300" height="460" rx="14" fill="url(#rackGrad)" />
+      
+      <!-- Top Vent Detail -->
+      <rect x="30" y="24" width="260" height="8" rx="2" fill="#0f172a" />
+      <rect x="30" y="38" width="260" height="8" rx="2" fill="#0f172a" />
+
+      <!-- Server Unit 1 (Patch Panel) -->
+      <g transform="translate(24, 60)">
+        <rect width="272" height="60" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1" />
+        <!-- Ethernet Ports -->
+        <rect x="18" y="22" width="16" height="12" rx="1" fill="#0f172a" />
+        <rect x="42" y="22" width="16" height="12" rx="1" fill="#0f172a" />
+        <rect x="66" y="22" width="16" height="12" rx="1" fill="#0f172a" />
+        <rect x="90" y="22" width="16" height="12" rx="1" fill="#0f172a" />
+        
+        <rect x="166" y="22" width="16" height="12" rx="1" fill="#0f172a" />
+        <rect x="190" y="22" width="16" height="12" rx="1" fill="#0f172a" />
+        <rect x="214" y="22" width="16" height="12" rx="1" fill="#0f172a" />
+        <rect x="238" y="22" width="16" height="12" rx="1" fill="#0f172a" />
+
+        <!-- Status LEDs -->
+        <circle cx="126" cy="28" r="4" fill="#10b981" filter="url(#glowGreen)" />
+        <circle cx="140" cy="28" r="4" fill="#10b981" />
+        <!-- Cables plugged in (stylized arcs) -->
+        <path d="M26 34 Q32 90 90 90" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" opacity="0.8" />
+        <path d="M50 34 Q56 120 180 120" fill="none" stroke="#10b981" stroke-width="4" stroke-linecap="round" opacity="0.8" />
+      </g>
+
+      <!-- Server Unit 2 (Main Switch / Router Console) -->
+      <g transform="translate(24, 140)">
+        <rect width="272" height="70" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1" />
+        <!-- Digital LCD Screen -->
+        <rect x="18" y="20" width="80" height="30" rx="4" fill="#0f172a" stroke="#475569" stroke-width="1" />
+        <text x="26" y="38" fill="#06b6d4" font-family="monospace" font-size="11" font-weight="bold" filter="url(#glowBlue)">NB_NET_1</text>
+        
+        <!-- Interactive Ports -->
+        <rect x="120" y="25" width="20" height="20" rx="3" fill="#0f172a" />
+        <rect x="150" y="25" width="20" height="20" rx="3" fill="#0f172a" />
+        <circle cx="210" cy="35" r="5" fill="#06b6d4" filter="url(#glowBlue)" />
+        <circle cx="225" cy="35" r="5" fill="#10b981" filter="url(#glowGreen)" />
+        <circle cx="240" cy="35" r="5" fill="#3b82f6" />
+      </g>
+
+      <!-- Server Unit 3 (Storage NAS Module) -->
+      <g transform="translate(24, 230)">
+        <rect width="272" height="110" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1" />
+        <!-- Disk Trays -->
+        <g transform="translate(18, 15)">
+          <rect width="236" height="20" rx="4" fill="#0f172a" />
+          <rect width="60" height="20" rx="4" fill="#475569" />
+          <circle cx="216" cy="10" r="4" fill="#10b981" filter="url(#glowGreen)" />
+        </g>
+        <g transform="translate(18, 45)">
+          <rect width="236" height="20" rx="4" fill="#0f172a" />
+          <rect width="60" height="20" rx="4" fill="#475569" />
+          <circle cx="216" cy="10" r="4" fill="#10b981" filter="url(#glowGreen)" />
+        </g>
+        <g transform="translate(18, 75)">
+          <rect width="236" height="20" rx="4" fill="#0f172a" />
+          <rect width="60" height="20" rx="4" fill="#475569" />
+          <circle cx="216" cy="10" r="4" fill="#ef4444" />
+        </g>
+      </g>
+
+      <!-- Server Unit 4 (UPS Backup Battery) -->
+      <g transform="translate(24, 360)">
+        <rect width="272" height="80" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1" />
+        <!-- Grid pattern -->
+        <line x1="20" y1="20" x2="252" y2="20" stroke="#0f172a" stroke-width="6" stroke-dasharray="4,6" />
+        <line x1="20" y1="36" x2="252" y2="36" stroke="#0f172a" stroke-width="6" stroke-dasharray="4,6" />
+        <line x1="20" y1="52" x2="252" y2="52" stroke="#0f172a" stroke-width="6" stroke-dasharray="4,6" />
+        <!-- Charge status -->
+        <rect x="200" y="24" width="50" height="32" rx="4" fill="#0f172a" />
+        <text x="206" y="44" fill="#10b981" font-family="sans-serif" font-size="11" font-weight="bold">98%</text>
+      </g>
+    </g>
+
+    <!-- Wi-Fi Router / Broadcaster & Wireless Signals (Right Side) -->
+    <g transform="translate(520, 160)" filter="url(#heavyShadow)">
+      <!-- Main Wi-Fi Hub -->
+      <circle cx="80" cy="160" r="76" fill="#ffffff" />
+      <circle cx="80" cy="160" r="66" fill="none" stroke="#06b6d4" stroke-width="2.5" stroke-dasharray="4,4" opacity="0.6" />
+      <circle cx="80" cy="160" r="50" fill="url(#ledBlue)" />
+      
+      <!-- Antenna core inside hub -->
+      <circle cx="80" cy="160" r="16" fill="#ffffff" />
+      
+      <!-- Wi-Fi Wave Broadcast Rings (Glow Effect) -->
+      <path d="M80 80 A80 80 0 0 1 160 160" fill="none" stroke="#06b6d4" stroke-width="6" stroke-linecap="round" opacity="0.2" filter="url(#glowBlue)" />
+      <path d="M80 50 A110 110 0 0 1 190 160" fill="none" stroke="#06b6d4" stroke-width="5" stroke-linecap="round" opacity="0.3" filter="url(#glowBlue)" />
+      <path d="M80 20 A140 140 0 0 1 220 160" fill="none" stroke="#06b6d4" stroke-width="4" stroke-linecap="round" opacity="0.4" filter="url(#glowBlue)" />
+      
+      <!-- Connection Node badges on waves -->
+      <g transform="translate(136, 44)">
+        <circle cx="0" cy="0" r="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+        <path d="M-8 -2 L-2 4 L8 -6" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g transform="translate(196, 106)">
+        <circle cx="0" cy="0" r="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+        <path d="M-6 -6 H6 V6 H-6 Z" fill="#3b82f6" />
+      </g>
+    </g>
+  </g>
+</svg>

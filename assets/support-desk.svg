@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">Mesa de Soporte y Diagnóstico</title>
+  <desc id="desc">Ilustración premium de soporte técnico informático, optimización de sistemas y asistencia de Northbyte Solutions.</desc>
+  <defs>
+    <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4f8fe"/>
+      <stop offset="100%" stop-color="#e8f1fd"/>
+    </linearGradient>
+    <linearGradient id="laptopBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#647184"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="neonCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+    <linearGradient id="neonBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <filter id="heavyShadow" x="-20%" y="-10%" width="140%" height="135%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#07111f" flood-opacity="0.16"/>
+    </filter>
+    <filter id="neonGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Base Canvas Background -->
+  <rect width="960" height="640" rx="24" fill="url(#canvasBg)"/>
+
+  <!-- Desktop Environment Group -->
+  <g transform="translate(60, 40)">
+    
+    <!-- Floating Support Chat / Metric Card (Left Background) -->
+    <g transform="translate(60, 90)" filter="url(#heavyShadow)">
+      <rect width="260" height="180" rx="16" fill="#ffffff" />
+      <!-- Header of Card -->
+      <rect width="260" height="48" rx="16" fill="#0f172a" />
+      <circle cx="28" cy="24" r="6" fill="#ef4444" />
+      <circle cx="44" cy="24" r="6" fill="#eab308" />
+      <circle cx="60" cy="24" r="6" fill="#22c55e" />
+      <text x="90" y="29" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">REMOTE_SUPPORT</text>
+      
+      <!-- Lines representing terminal data -->
+      <rect x="24" y="72" width="212" height="12" rx="4" fill="#f1f5f9" />
+      <rect x="24" y="96" width="160" height="12" rx="4" fill="#f1f5f9" />
+      <rect x="24" y="120" width="190" height="12" rx="4" fill="#e0f2fe" />
+      <circle cx="34" cy="126" r="4" fill="#3b82f6" />
+      <rect x="24" y="144" width="120" height="12" rx="4" fill="#f1f5f9" />
+    </g>
+
+    <!-- Main Laptop Computer (Center Foreground) -->
+    <g transform="translate(190, 110)" filter="url(#heavyShadow)">
+      <!-- Laptop Screen Shell back -->
+      <rect x="40" y="20" width="460" height="310" rx="20" fill="url(#laptopBody)" />
+      <!-- Screen Bezel -->
+      <rect x="48" y="28" width="444" height="294" rx="14" fill="#090d16" />
+      <!-- Screen Matte Area -->
+      <rect x="56" y="36" width="428" height="278" rx="8" fill="#0a0f1d" />
+
+      <!-- Screen UI Content -->
+      <!-- Top header line of screen -->
+      <line x1="56" y1="64" x2="484" y2="64" stroke="#1e293b" stroke-width="1" />
+      <!-- Circular window decorations -->
+      <circle cx="76" cy="50" r="5" fill="#ef4444" opacity="0.8"/>
+      <circle cx="92" cy="50" r="5" fill="#eab308" opacity="0.8"/>
+      <circle cx="108" cy="50" r="5" fill="#22c55e" opacity="0.8"/>
+      <!-- Status text -->
+      <text x="210" y="54" fill="#475569" font-family="monospace" font-size="11" font-weight="bold">DIAGNOSTIC_CONSOLE v2.8</text>
+
+      <!-- Center Hexagonal Scan Target -->
+      <polygon points="270,115 315,140 315,190 270,215 225,190 225,140" fill="none" stroke="#06b6d4" stroke-width="3" stroke-linejoin="round" opacity="0.6" filter="url(#neonGlow)"/>
+      <polygon points="270,123 307,145 307,185 270,207 233,185 233,145" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" opacity="0.8"/>
+      <circle cx="270" cy="165" r="14" fill="#06b6d4" filter="url(#neonGlow)"/>
+      <circle cx="270" cy="165" r="6" fill="#ffffff" />
+      
+      <!-- Diagnostic waves / radar rings -->
+      <circle cx="270" cy="165" r="62" fill="none" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="6,8" opacity="0.4" />
+      <circle cx="270" cy="165" r="82" fill="none" stroke="#3b82f6" stroke-width="1" stroke-dasharray="4,6" opacity="0.25" />
+
+      <!-- Left Bar Charts (performance metrics) -->
+      <rect x="76" y="90" width="80" height="15" rx="3" fill="#1e293b" />
+      <rect x="76" y="90" width="55" height="15" rx="3" fill="url(#neonCyan)" />
+      <text x="82" y="101" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="bold">CPU 68%</text>
+
+      <rect x="76" y="115" width="80" height="15" rx="3" fill="#1e293b" />
+      <rect x="76" y="115" width="35" height="15" rx="3" fill="url(#neonBlue)" />
+      <text x="82" y="126" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="bold">RAM 44%</text>
+      
+      <!-- Right Terminal log lines -->
+      <text x="350" y="100" fill="#22c55e" font-family="monospace" font-size="10">&gt; SYSTEM OK</text>
+      <text x="350" y="118" fill="#38bdf8" font-family="monospace" font-size="10">&gt; NET_SCAN</text>
+      <text x="350" y="136" fill="#94a3b8" font-family="monospace" font-size="9">&gt; IP: 192.168.1.45</text>
+      <text x="350" y="154" fill="#94a3b8" font-family="monospace" font-size="9">&gt; DNS: RESOLVED</text>
+      <text x="350" y="172" fill="#eab308" font-family="monospace" font-size="9">&gt; TEMP: 42°C (STABLE)</text>
+      
+      <!-- Big diagnostic panel alert bottom -->
+      <rect x="76" y="224" width="388" height="66" rx="10" fill="#111827" stroke="#1e293b" stroke-width="1.5" />
+      <!-- Small graphic waves -->
+      <path d="M96 260 L120 244 L144 268 L168 236 L192 254 L216 240 L240 262 L264 250" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" />
+      <circle cx="264" cy="250" r="4" fill="#22c55e" filter="url(#neonGlow)" />
+      <!-- Diagnostic summary text -->
+      <text x="290" y="250" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Optimización de Equipos</text>
+      <text x="290" y="266" fill="#647184" font-family="system-ui, sans-serif" font-size="10">Rendimiento incrementado +34%</text>
+
+      <!-- Laptop Base hinge -->
+      <path d="M90 330 L450 330 L460 344 L80 344 Z" fill="#334155" />
+      
+      <!-- Laptop Base Keyboard unit -->
+      <path d="M30 344 L510 344 L550 376 L-10 376 Z" fill="url(#laptopBody)" />
+      <!-- Keyboard key area outline -->
+      <polygon points="40,348 500,348 522,366 18,366" fill="#1e293b" />
+      <!-- Trackpad -->
+      <rect x="235" y="367" width="70" height="8" rx="2" fill="#475569" />
+    </g>
+
+    <!-- Floating Security / Cloud Check Card (Right Background) -->
+    <g transform="translate(540, 240)" filter="url(#heavyShadow)">
+      <rect width="240" height="150" rx="16" fill="#ffffff" />
+      <rect width="240" height="42" rx="16" fill="#15926b" />
+      <text x="20" y="26" fill="#ffffff" font-family="system-ui, sans-serif" font-size="13" font-weight="bold">SECURE_TUNNEL</text>
+      <circle cx="210" cy="21" r="7" fill="#ffffff" opacity="0.3" />
+      
+      <!-- Circle connection logic inside card -->
+      <circle cx="60" cy="95" r="22" fill="#effaf5" stroke="#15926b" stroke-width="2" />
+      <path d="M52 95 L58 101 L68 89" fill="none" stroke="#15926b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      
+      <!-- Text details -->
+      <text x="96" y="88" fill="#0f172a" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">VPN ACTIVA</text>
+      <text x="96" y="104" fill="#647184" font-family="system-ui, sans-serif" font-size="10">Encriptación de extremo a extremo</text>
+      <text x="96" y="118" fill="#15926b" font-family="system-ui, sans-serif" font-size="9" font-weight="bold">PROTECCIÓN ACTIVA</text>
+    </g>
+  </g>
+</svg>
